@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA Vision | Showroom Collection</title>
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layouts.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+    <div class="cursor-glow"></div>
+
+    <header class="site-header">
+        <a href="index.html" class="brand-logo text-gradient">AURA</a>
+        <nav>
+            <ul style="display: flex; gap: 2.5rem;">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="technology.html" class="nav-link">Tecnología</a></li>
+                <li><a href="collection.html" class="nav-link" style="color: var(--clr-text);">Showroom</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section" style="padding-top: 20vh; text-align: center;">
+            <div class="container">
+                <h1 class="reveal-scale text-gradient">El Showroom</h1>
+                <p class="reveal-up delay-1" style="margin: 0 auto;">Elige el formato de tu próxima ventana a la realidad.</p>
+            </div>
+        </section>
+
+        <section class="section section--no-pad-top">
+            <div class="container grid-2">
+                
+                <!-- Product 1 -->
+                <article class="tv-card reveal-up">
+                    <div class="tv-card__img-wrap">
+                        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?q=80&w=1000&auto=format&fit=crop" alt="AURA Serie Z TV OLED" class="tv-card__screen">
+                    </div>
+                    <span class="tv-card__spec">OLED 8K / 77" & 88"</span>
+                    <h3 class="tv-card__title">AURA Serie Z</h3>
+                    <div class="glow-line is-inview" style="margin: 1rem 0;"></div>
+                    
+                    <div class="spec-item">
+                        <span class="spec-name">Panel</span>
+                        <span class="spec-value">OLED META 2.0</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-name">Procesador</span>
+                        <span class="spec-value">A9 Neuronal</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-name">Brillo Pico</span>
+                        <span class="spec-value">2100 Nits</span>
+                    </div>
+                    
+                    <div style="margin-top: 2rem;">
+                        <a href="#" class="btn-glow" style="padding: 0.8rem 2rem; width: 100%;">Configurar Modelo</a>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="tv-card reveal-up delay-1">
+                    <div class="tv-card__img-wrap">
+                        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?q=80&w=1000&auto=format&fit=crop" alt="AURA Serie X TV MicroLED" class="tv-card__screen">
+                    </div>
+                    <span class="tv-card__spec">MicroLED / 97" a 146"</span>
+                    <h3 class="tv-card__title">AURA Serie X</h3>
+                    <div class="glow-line is-inview" style="margin: 1rem 0;"></div>
+                    
+                    <div class="spec-item">
+                        <span class="spec-name">Panel</span>
+                        <span class="spec-value">MicroLED Inorgánico</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-name">Procesador</span>
+                        <span class="spec-value">A9x Quantum</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-name">Brillo Pico</span>
+                        <span class="spec-value">4000 Nits</span>
+                    </div>
+                    
+                    <div style="margin-top: 2rem;">
+                        <a href="#" class="btn-glow" style="padding: 0.8rem 2rem; width: 100%;">Solicitar Cotización</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container text-center" style="text-align: center; font-size: var(--text-xs); color: var(--clr-text-muted);">
+            <p>&copy; 2026 AURA Vision Technologies. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

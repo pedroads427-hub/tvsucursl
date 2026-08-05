@@ -1,0 +1,104 @@
+/* ==========================================================================
+   Layouts - AURA VISION
+   ========================================================================== */
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--padding-x);
+}
+
+/* Header Glassmorphism */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: var(--space-sm) var(--padding-x);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  background: var(--clr-bg-glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: var(--border-glass);
+  transition: transform var(--transition-medium);
+}
+
+.site-header.hidden {
+  transform: translateY(-100%);
+}
+
+.section {
+  padding: var(--space-xl) 0;
+  position: relative;
+  z-index: 1;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 10vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+@media (min-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+@media (min-width: 768px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Sticky layout for Tech specs */
+.sticky-wrap {
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 1024px) {
+  .sticky-wrap {
+    flex-direction: row;
+    gap: var(--space-xl);
+  }
+  .sticky-sidebar {
+    flex: 1;
+    position: sticky;
+    top: 20vh;
+    height: max-content;
+  }
+  .sticky-content {
+    flex: 1.5;
+  }
+}
+
+.site-footer {
+  border-top: var(--border-glass);
+  padding: var(--space-xl) 0 var(--space-md);
+  background: radial-gradient(circle at bottom, rgba(0,229,255,0.05) 0%, transparent 50%);
+}

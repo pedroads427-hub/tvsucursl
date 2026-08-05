@@ -1,0 +1,91 @@
+/* ==========================================================================
+   Motion & Animation - AURA VISION
+   ========================================================================== */
+
+/* Preloader - Turn On Effect (Like an old CRT or high-tech screen) */
+.preloader {
+  position: fixed;
+  inset: 0;
+  background-color: var(--clr-bg);
+  z-index: 10000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity var(--transition-medium);
+}
+.preloader.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Turn On Animation for main wrapper */
+.turn-on {
+  animation: turnOn 1.2s var(--ease-expo) forwards;
+}
+
+@keyframes turnOn {
+  0% {
+    transform: scale(1, 0.005) translate3d(0, 0, 0);
+    filter: brightness(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1, 0.005) translate3d(0, 0, 0);
+    filter: brightness(2);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1, 1) translate3d(0, 0, 0);
+    filter: brightness(1);
+    opacity: 1;
+  }
+}
+
+/* Reveal Up */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity var(--transition-medium), transform var(--transition-medium);
+}
+.reveal-up.is-inview {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delays */
+.delay-1 { transition-delay: 0.1s; }
+.delay-2 { transition-delay: 0.2s; }
+.delay-3 { transition-delay: 0.3s; }
+.delay-4 { transition-delay: 0.4s; }
+
+/* Scale Reveal (Good for TV panels) */
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity var(--transition-slow), transform var(--transition-slow);
+}
+.reveal-scale.is-inview {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Glowing Line */
+.glow-line {
+  width: 0;
+  height: 1px;
+  background: var(--grad-quantum);
+  box-shadow: 0 0 10px var(--clr-neon-cyan);
+  transition: width var(--transition-slow);
+}
+.glow-line.is-inview {
+  width: 100%;
+}
+
+/* Ambient Pulse for Backgrounds */
+.pulse-bg {
+  animation: ambientPulse 8s infinite alternate ease-in-out;
+}
+@keyframes ambientPulse {
+  0% { opacity: 0.3; }
+  100% { opacity: 0.7; }
+}

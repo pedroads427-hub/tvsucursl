@@ -1,0 +1,150 @@
+/* ==========================================================================
+   Components - AURA VISION
+   ========================================================================== */
+
+/* Brand Logo */
+.brand-logo {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* Nav Links */
+.nav-link {
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  position: relative;
+  padding: 0.5rem 0;
+  color: var(--clr-text-muted);
+}
+.nav-link:hover {
+  color: var(--clr-text);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+/* Glow Button */
+.btn-glow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 2.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  color: var(--clr-text);
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transition-medium);
+  backdrop-filter: blur(10px);
+}
+.btn-glow::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: var(--grad-quantum);
+  opacity: 0;
+  transition: all var(--transition-medium);
+  z-index: -1;
+}
+.btn-glow:hover {
+  border-color: transparent;
+  box-shadow: 0 0 20px var(--clr-neon-cyan);
+}
+.btn-glow:hover::before {
+  left: 0;
+  opacity: 1;
+}
+
+/* TV Product Card */
+.tv-card {
+  background: var(--clr-bg-glass);
+  border: var(--border-glass);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  position: relative;
+  overflow: hidden;
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+  backdrop-filter: blur(10px);
+}
+.tv-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 229, 255, 0.1);
+  border-color: rgba(0, 229, 255, 0.3);
+}
+.tv-card__img-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  margin-bottom: var(--space-md);
+}
+.tv-card__screen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 2px solid #111; /* Bezel */
+  box-shadow: 0 0 20px rgba(0,0,0,0.8);
+  transition: filter var(--transition-fast);
+}
+.tv-card:hover .tv-card__screen {
+  filter: brightness(1.2) contrast(1.1);
+}
+.tv-card__title {
+  font-size: var(--text-xl);
+  margin-bottom: 0.25rem;
+}
+.tv-card__spec {
+  color: var(--clr-neon-cyan);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  letter-spacing: 0.05em;
+}
+
+/* Gradient Text */
+.text-gradient {
+  background: var(--grad-quantum);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Tech Spec Item */
+.spec-item {
+  border-bottom: var(--border-glass);
+  padding: var(--space-sm) 0;
+  display: flex;
+  justify-content: space-between;
+}
+.spec-name {
+  color: var(--clr-text-muted);
+}
+.spec-value {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+/* Cursor Glow */
+.cursor-glow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(0,229,255,0.15) 0%, rgba(0,0,0,0) 70%);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 0; /* Behind content, acting as a flashlight on the background */
+  mix-blend-mode: screen;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA Vision | Tecnología e Ingeniería</title>
+    
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layouts.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/motion.css">
+</head>
+<body>
+    <div class="cursor-glow"></div>
+
+    <header class="site-header">
+        <a href="index.html" class="brand-logo text-gradient">AURA</a>
+        <nav>
+            <ul style="display: flex; gap: 2.5rem;">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="technology.html" class="nav-link" style="color: var(--clr-text);">Tecnología</a></li>
+                <li><a href="collection.html" class="nav-link">Showroom</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="section" style="padding-top: 15vh;">
+            <div class="container sticky-wrap">
+                <!-- Sidebar Title -->
+                <div class="sticky-sidebar reveal-up">
+                    <h1 class="text-gradient">Ingeniería<br>Neuronal</h1>
+                    <p>Cómo AURA está reescribiendo las reglas de la luz y el sonido.</p>
+                </div>
+                
+                <!-- Content Area -->
+                <div class="sticky-content">
+                    <div style="margin-bottom: var(--space-2xl);">
+                        <div class="reveal-scale" style="aspect-ratio: 16/9; background: #111; margin-bottom: var(--space-md); border-radius: var(--radius-sm); overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="Circuito microchip macro" style="width:100%; height:100%; object-fit:cover; mix-blend-mode: screen;">
+                        </div>
+                        <h2 class="reveal-up">Procesador A9 Quantum</h2>
+                        <div class="glow-line is-inview" style="margin: 1rem 0 2rem 0;"></div>
+                        <p class="reveal-up">El cerebro de nuestras pantallas no es un procesador de imagen convencional. Es una red neuronal de aprendizaje profundo entrenada con más de 10 millones de imágenes y fotogramas de cine. El A9 analiza el contenido en la pantalla, separando los elementos de primer plano del fondo para aumentar la profundidad tridimensional, haciendo que una película en 2D se sienta vívidamente volumétrica.</p>
+                    </div>
+
+                    <div style="margin-bottom: var(--space-2xl);">
+                        <div class="reveal-scale" style="aspect-ratio: 16/9; background: #111; margin-bottom: var(--space-md); border-radius: var(--radius-sm); overflow: hidden;">
+                            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1200&auto=format&fit=crop" alt="Luz cibernética abstracta" style="width:100%; height:100%; object-fit:cover;">
+                        </div>
+                        <h2 class="reveal-up">MicroLED Matrix</h2>
+                        <div class="glow-line is-inview" style="margin: 1rem 0 2rem 0;"></div>
+                        <p class="reveal-up">La arquitectura clásica OLED es perfecta para interiores, pero la Serie X emplea MicroLED. Un material inorgánico que permite niveles de brillo pico de hasta 4000 nits, imposibles para un panel orgánico, reteniendo el negro perfecto sin riesgo de retención de imagen (burn-in). Es luz en estado puro, diseñada para salas bañadas por el sol.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="text-center" style="text-align: center; margin-bottom: var(--space-xl);">
+                <h2 class="text-gradient">Vive la luz.</h2>
+                <a href="collection.html" class="btn-glow" style="margin-top: 2rem;">Ver Colección</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
